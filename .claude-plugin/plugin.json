@@ -1,0 +1,11 @@
+{
+  "name": "claude-skill-wp-php-architecture",
+  "version": "1.0.0",
+  "description": "Expert WordPress PHP architecture skill covering repository pattern, service layer, DDD adapted for WordPress hooks, SOLID principles in plugin/theme development, and modern PHP patterns for WordPress.",
+  "skills": [
+    {
+      "name": "wp-php-architecture",
+      "path": "skills/wp-php-architecture/SKILL.md"
+    }
+  ]
+}
