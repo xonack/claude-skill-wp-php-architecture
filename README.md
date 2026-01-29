@@ -1,4 +1,4 @@
-# claude-skill-wp-php-architecture
+# wp-php-architecture-claude-skill
 
 Expert WordPress PHP architecture skill covering repository pattern, service layer, DDD adapted for WordPress hooks, SOLID principles in plugin/theme development, and modern PHP patterns for WordPress.
 
@@ -7,7 +7,7 @@ Expert WordPress PHP architecture skill covering repository pattern, service lay
 ### Claude Code Plugin Marketplace
 
 ```bash
-/plugin install https://github.com/xonack/claude-skill-wp-php-architecture
+/plugin install https://github.com/xonack/wp-php-architecture-claude-skill
 ```
 
 ### Manual Installation
@@ -30,7 +30,7 @@ Once installed, the skill activates automatically when working on relevant WordP
 ## Structure
 
 ```
-claude-skill-wp-php-architecture/
+wp-php-architecture-claude-skill/
 ├── README.md
 ├── LICENSE
 ├── .claude-plugin/
